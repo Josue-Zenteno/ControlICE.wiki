@@ -28,7 +28,7 @@ First things first, **ControlICE** is an electricity consumption monitoring syst
 ## ControlICE Work Flow
 ControlICE works like a swiss watch, every component has a purpose and it is a very specific one.
 
-1) First, the [rest_manager.py](https://github.com/Josue-Zenteno/ControlICE/blob/main/src/Components/rest_manager.py) makes a GET request to the local server of one of the Wibeee devices that is installed at ITSI Lab. As a result of the request, an XML file with all the measurement values collected by teh Wibeee device is returned.
+1) First, the [rest_manager.py](https://github.com/Josue-Zenteno/ControlICE/blob/main/src/Components/rest_manager.py) makes a GET request to the local server of one of the Wibeee devices that is installed at ITSI Lab. As a result of the request, an XML file with all the measurement values collected by the Wibeee device is returned.
 
 2) Then it's time for the [xml_manager.py](https://github.com/Josue-Zenteno/ControlICE/blob/main/src/Components/xml_manager.py), that will turn the given XML file into a Dictionary. This is to work easily with the given data.
 
