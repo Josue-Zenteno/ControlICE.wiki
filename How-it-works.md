@@ -44,5 +44,3 @@ ControlICE works like a swiss watch, every component has a purpose and it is a v
 
 This process is repeated every 10s.
 
-## Picture of the complete Work Flow
-
